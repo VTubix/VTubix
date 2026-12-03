@@ -233,17 +233,20 @@ Instead of immediately purchasing a ready-made solution for every problem, I enj
 
 ---
 
+
 ## 📊 GitHub-Statistiken | GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=VTubix&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff003c&icon_color=ff003c&text_color=c9d1d9" width="49%" />
+![Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FVTubix&query=%24.public_repos&label=Repositories&color=b30000&style=for-the-badge&logo=github)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VTubix&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff003c&text_color=c9d1d9" width="49%" />
+![Followers](https://img.shields.io/github/followers/VTubix?style=for-the-badge&color=b30000&logo=github)
 
-<img src="https://streak-stats.demolab.com?user=VTubix&theme=dark&hide_border=true&background=0d1117&ring=ff003c&fire=ff003c&currStreakLabel=ff003c" width="70%" />
+![Stars](https://img.shields.io/github/stars/VTubix?style=for-the-badge&color=b30000&logo=github)
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VTubix&bg_color=0d1117&color=ff003c&line=ff003c&point=ffffff&area=true&hide_border=true" width="95%" />
+<br>
+
+<img src="https://streak-stats.demolab.com?user=VTubix&theme=dark&hide_border=true&background=0d1117&ring=ff003c&fire=ff003c&currStreakLabel=ff003c" width="85%" />
 
 </div>
 
